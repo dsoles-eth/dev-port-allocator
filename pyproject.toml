@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "dev-port-allocator"
+version = "0.1.0"
+description = "A lightweight CLI tool that manages port allocations for local development services to prevent conflicts."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["python", "docker-py", "click", "rich"]
+dependencies = ["click", "docker", "rich"]
+
+[project.urls]
+Homepage = "https://github.com/{GITHUB_USERNAME}/dev-port-allocator"
